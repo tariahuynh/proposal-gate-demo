@@ -1,0 +1,1 @@
+var e=new URL(`vfs_fonts-CHbuN0D8.js`,import.meta.url).href;export{e as default};
